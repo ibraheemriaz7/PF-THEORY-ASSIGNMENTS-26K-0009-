@@ -1,3 +1,10 @@
+/*ASSINGMENT 3 QUESTION 3
+* Name:    Ibraheem Riaz
+* Roll No: 26K-0009
+* Class:   BAI 1A
+*/
+
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <math.h>
