@@ -8,6 +8,7 @@
 
 - [Assignment 01](#assignment-01)
 - [Assignment 02](#assignment-02)
+- [Assignment 03](#assignment-03)
 
 ---
 
@@ -128,3 +129,27 @@
 | Q3 | [C file](<PF Assignment 2/Q3.c>) |
 | Q4 | [C file](<PF Assignment 2/Q4.c>) |
 | Q5 | [C file](<PF Assignment 2/Q5.c>) |
+
+---
+
+## Assignment 03
+
+### Questions
+
+| Question | Topic | C File | Screenshots |
+|----------|-------|--------|-------------|
+| Q1 | Conway's Game of Life | [C file](<PF ASSIGNMENT 3/Q1.c>) | [SS1](<PF ASSIGNMENT 3/Q1(SS1).png>), [SS2](<PF ASSIGNMENT 3/Q1(SS2).png>) |
+| Q2 | 3D Fast Fourier Transform | [C file](<PF ASSIGNMENT 3/Q2.c>) | [SS1](<PF ASSIGNMENT 3/Q2(SS1).png>) |
+| Q3 | Polymorphic Geometry Engine | [C file](<PF ASSIGNMENT 3/Q3.c>) | [SS1](<PF ASSIGNMENT 3/Q3(SS1).png>) |
+| Q4 | Pattern Printing | [C file](<PF ASSIGNMENT 3/Q4.c>) | [SS1](<PF ASSIGNMENT 3/Q4(SS1).png>), [SS2](<PF ASSIGNMENT 3/Q4(SS2).png>), [SS3](<PF ASSIGNMENT 3/Q4(SS3).png>) |
+| Q5 | Another Pattern | [C file](<PF ASSIGNMENT 3/Q5.c>) | [SS1](<PF ASSIGNMENT 3/Q5(SS1).png>) |
+| Q6 | First N Taxicab Numbers | [C file](<PF ASSIGNMENT 3/Q6.c>) | [SS1](<PF ASSIGNMENT 3/Q6(SS1).png>) |
+| Q7 | Geometric Convex Hull Engine | [C file](<PF ASSIGNMENT 3/Q7.c>) | [SS1](<PF ASSIGNMENT 3/Q7(SS1).png>) |
+
+### Input Files
+
+| File | Used In |
+|------|---------|
+| [INPUT.TXT](<PF ASSIGNMENT 3/INPUT.TXT>) | Q1 |
+| [grid.txt](<PF ASSIGNMENT 3/grid.txt>) | Q2 |
+| [points.txt](<PF ASSIGNMENT 3/points.txt>) | Q7 |
