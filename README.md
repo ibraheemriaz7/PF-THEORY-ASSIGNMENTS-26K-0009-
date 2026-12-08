@@ -141,8 +141,8 @@
 | Q1 | Conway's Game of Life | [C file](<PF ASSIGNMENT 3/Q1.c>) | [SS1](<PF ASSIGNMENT 3/Q1(SS1).png>), [SS2](<PF ASSIGNMENT 3/Q1(SS2).png>) |
 | Q2 | 3D Fast Fourier Transform | [C file](<PF ASSIGNMENT 3/Q2.c>) | [SS1](<PF ASSIGNMENT 3/Q2(SS1).png>) |
 | Q3 | Polymorphic Geometry Engine | [C file](<PF ASSIGNMENT 3/Q3.c>) | [SS1](<PF ASSIGNMENT 3/Q3(SS1).png>) |
-| Q4 | Pattern Printing | [C file](<PF ASSIGNMENT 3/Q4.c>) | [SS1](<PF ASSIGNMENT 3/Q4(SS1).png>), [SS2](<PF ASSIGNMENT 3/Q4(SS2).png>), [SS3](<PF ASSIGNMENT 3/Q4(SS3).png>) |
-| Q5 | Another Pattern | [C file](<PF ASSIGNMENT 3/Q5.c>) | [SS1](<PF ASSIGNMENT 3/Q5(SS1).png>) |
+| Q4 | Pentagon Pattern | [C file](<PF ASSIGNMENT 3/Q4.c>) | [SS1](<PF ASSIGNMENT 3/Q4(SS1).png>), [SS2](<PF ASSIGNMENT 3/Q4(SS2).png>), [SS3](<PF ASSIGNMENT 3/Q4(SS3).png>) |
+| Q5 | Star Pattern | [C file](<PF ASSIGNMENT 3/Q5.c>) | [SS1](<PF ASSIGNMENT 3/Q5(SS1).png>) |
 | Q6 | First N Taxicab Numbers | [C file](<PF ASSIGNMENT 3/Q6.c>) | [SS1](<PF ASSIGNMENT 3/Q6(SS1).png>) |
 | Q7 | Geometric Convex Hull Engine | [C file](<PF ASSIGNMENT 3/Q7.c>) | [SS1](<PF ASSIGNMENT 3/Q7(SS1).png>) |
 
